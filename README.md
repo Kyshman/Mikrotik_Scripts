@@ -13,7 +13,7 @@ You should first create a new system script using the following commands:
 - *Remember to change the owner to the correct USERNAME of the script's creator - Usually admin or the username you use to login to the Mikrotik*
 
 ```
-/system script add name="HE-DDNS" owner=tony \
+/system script add name="HE-DDNS" owner=admin \
 comment="Script to update Hurricane Electric DDNS" \
 policy=read,write,test source="PASTE CONTENTS OF DDNS_he.net.rsc HERE"
 ```
